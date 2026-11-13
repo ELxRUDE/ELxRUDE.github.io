@@ -1,0 +1,75 @@
+/* Paleta oscura: negro carbón, blanco y acentos con degradado */
+:root[data-theme='dark'] {
+  --sl-color-black: #141416;      /* fondo principal (negro carbón) */
+  --sl-color-gray-6: #1c1c1f;     /* fondos de tarjetas y barras */
+  --sl-color-gray-5: #2a2a2f;     /* bordes y separadores */
+  --sl-color-white: #ffffff;      /* texto principal (blanco) */
+
+  --sl-color-accent-low: #2a1850; /* fondo suave de acentos */
+  --sl-color-accent: #8b5cf6;     /* color de acento (violeta) */
+  --sl-color-accent-high: #c4b5fd;/* acento claro para enlaces */
+}
+
+/* Degradado celeste → violeta en el nombre del sitio */
+.site-title {
+  background: linear-gradient(90deg, #22d3ee, #a855f7);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: 800;
+}
+
+/* Degradado en el título principal de cada guía */
+h1#_top {
+  background: linear-gradient(90deg, #22d3ee, #a855f7);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+   /* Portada: contenido más ancho para que el banner recupere su tamaño */
+:root:has(.banner) {
+     --sl-content-width: 75rem;
+}
+   /* ===== Menú lateral oculto hasta abrirlo (pantallas anchas) ===== */
+   @media (min-width: 50rem) {
+     /* El contenido usa todo el ancho; el menú flota encima al abrirlo */
+     html[data-has-sidebar] {
+       --sl-content-inline-start: 0rem;
+     }
+     .sidebar-pane {
+       transform: translateX(-100%);
+       visibility: hidden !important;
+       transition: transform 0.25s ease, visibility 0.25s;
+     }
+     html[data-menu-abierto] .sidebar-pane {
+       transform: translateX(0);
+       visibility: visible !important;
+       box-shadow: 8px 0 24px rgba(0, 0, 0, 0.45);
+     }
+   }
+
+   /* Botón para abrir y cerrar el menú */
+   .boton-menu-lateral {
+     position: fixed;
+     top: calc(var(--sl-nav-height, 3.5rem) + 0.75rem);
+     left: 0.75rem;
+     z-index: 100;
+     padding: 0.5rem 0.9rem;
+     border: 1px solid var(--sl-color-gray-5);
+     border-radius: 999px;
+     background: var(--sl-color-gray-6);
+     color: var(--sl-color-white);
+     font-weight: 600;
+     cursor: pointer;
+     transition: left 0.25s ease;
+   }
+   /* Con el menú abierto, el botón se pega a su borde derecho */
+   html[data-menu-abierto] .boton-menu-lateral {
+     left: calc(var(--sl-sidebar-width, 18.75rem) + 0.75rem);
+   }
+   /* En pantallas pequeñas Starlight ya trae su propio botón ☰ */
+   @media (max-width: 49.999rem) {
+     .boton-menu-lateral {
+       display: none;
+     }
+   }

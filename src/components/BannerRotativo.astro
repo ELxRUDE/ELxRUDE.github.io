@@ -1,0 +1,187 @@
+---
+// Aquí defines las guías destacadas. Cambia los textos y enlaces a tu gusto.
+  const slides = [
+    {
+     enlace: '/informacion-extra/',
+     imagen: '/images/banner/Toy-program.jpg',
+     alt: 'Banner de Toy Program',
+    },
+    {
+     enlace: '/guias-basicas/',
+     imagen: '/images/banner/Guias-basicas.jpg',
+     alt: 'Banner de Guías básicas',
+   },
+    {
+     enlace: '/guias-avanzadas/',
+     imagen: '/images/banner/Guias-avanzadas.jpg',
+     alt: 'Banner de Guías avanzadas',
+    },
+   ];
+---
+// html
+<section class="banner" aria-roledescription="carrusel" aria-label="Guías destacadas">
+  <div class="slides">
+           {slides.map((s, i) => (
+         <a class={`slide ${i === 0 ? 'activo' : ''}`} href={s.enlace}>
+           {s.imagen && (
+             <div class="fondo">
+               <img src={s.imagen} alt={s.alt ?? ''} loading={i === 0 ? 'eager' : 'lazy'} />
+             </div>
+           )}
+           <span class="etiqueta">{s.etiqueta}</span>
+           <h2>{s.titulo}</h2>
+           <p>{s.texto}</p>
+         </a>
+       ))}
+  </div>
+
+  <button class="flecha izq" aria-label="Guía anterior">‹</button>
+  <button class="flecha der" aria-label="Guía siguiente">›</button>
+
+  <div class="puntos">
+    {slides.map((_, i) => (
+      <button class={`punto ${i === 0 ? 'activo' : ''}`} aria-label={`Ir a la guía ${i + 1}`} data-i={i}></button>
+    ))}
+  </div>
+</section>
+
+<style>
+  .banner {
+    position: relative;
+    height: clamp(320px, 42vw, 520px);
+    border-radius: 16px;
+    overflow: hidden;
+    background: #141416;
+    margin-block: 1.5rem;
+  }
+  .slide {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 2rem 4rem;
+    color: #ffffff;
+    text-decoration: none;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.6s, visibility 0.6s;
+  }
+  .slide.activo {
+    opacity: 1;
+    visibility: visible;
+  }
+  /* Un degradado distinto para cada guía */
+  .slide:nth-child(3n + 1) { background: linear-gradient(135deg, #0e7490, #6d28d9); }
+  .slide:nth-child(3n + 2) { background: linear-gradient(135deg, #6d28d9, #be185d); }
+  .slide:nth-child(3n + 3) { background: linear-gradient(135deg, #0f766e, #1d4ed8); }
+
+  .etiqueta {
+    font-size: 0.8rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    opacity: 0.85;
+  }
+  h2 {
+    margin: 0.4rem 0;
+    font-size: 2rem;
+    color: #ffffff;
+  }
+  p {
+    margin: 0;
+    max-width: 40ch;
+    color: #f1f1f4;
+  }
+  .flecha {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 2.5rem;
+    height: 2.5rem;
+    border: none;
+    border-radius: 50%;
+    background: rgba(20, 20, 22, 0.55);
+    color: #ffffff;
+    font-size: 1.5rem;
+    cursor: pointer;
+  }
+  .flecha:hover { background: rgba(20, 20, 22, 0.85); }
+  .izq { left: 0.75rem; }
+  .der { right: 0.75rem; }
+
+  .puntos {
+    position: absolute;
+    bottom: 0.75rem;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 0.5rem;
+  }
+  .punto {
+    width: 0.7rem;
+    height: 0.7rem;
+    border: none;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.4);
+    cursor: pointer;
+  }
+  .punto.activo { background: #ffffff; }
+   .fondo {
+     position: absolute;
+     inset: 0;
+   }
+   .fondo img {
+     width: 100%;
+     height: 100%;
+     object-fit: cover; /* recorta la imagen para llenar el banner sin deformarla */
+   }
+   /* Capa oscura que se desvanece hacia la derecha para que el texto se lea bien */
+   
+   /* El texto queda por encima de la imagen */
+   .etiqueta,
+   h2,
+   p {
+     position: relative;
+     z-index: 1;
+   }  
+  @media (max-width: 600px) {
+    .slide { padding: 1.5rem 3.5rem; }
+    h2 { font-size: 1.4rem; }
+  }
+</style>
+
+<script>
+  const banner = document.querySelector('.banner');
+  if (banner) {
+    const slides = banner.querySelectorAll('.slide');
+    const puntos = banner.querySelectorAll('.punto');
+    let actual = 0;
+    let pausado = false;
+
+    function mostrar(n) {
+      actual = (n + slides.length) % slides.length;
+      slides.forEach((s, i) => s.classList.toggle('activo', i === actual));
+      puntos.forEach((p, i) => p.classList.toggle('activo', i === actual));
+    }
+
+    banner.querySelector('.izq').addEventListener('click', () => mostrar(actual - 1));
+    banner.querySelector('.der').addEventListener('click', () => mostrar(actual + 1));
+    puntos.forEach((p) =>
+      p.addEventListener('click', () => mostrar(Number(p.dataset.i)))
+    );
+
+    // Se detiene al pasar el mouse o al usar el teclado dentro del banner
+    banner.addEventListener('mouseenter', () => (pausado = true));
+    banner.addEventListener('mouseleave', () => (pausado = false));
+    banner.addEventListener('focusin', () => (pausado = true));
+    banner.addEventListener('focusout', () => (pausado = false));
+
+    // Rota solo si la persona no pidió "reducir movimiento" en su sistema
+    const reducir = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (!reducir) {
+      setInterval(() => {
+        if (!pausado) mostrar(actual + 1);
+      }, 6000);
+    }
+  }
+</script>

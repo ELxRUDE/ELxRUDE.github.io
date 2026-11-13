@@ -1,0 +1,68 @@
+---
+   import { getCollection } from 'astro:content';
+
+   // "seccion" es el nombre de la carpeta, por ejemplo 'guias-basicas'
+   const { seccion } = Astro.props;
+
+   // Toma todas las guías de esa carpeta, menos la página índice
+   const guias = (
+     await getCollection('docs', ({ id }) =>
+       id.startsWith(`${seccion}/`) && !id.endsWith('/index')
+     )
+   ).sort(
+     (a, b) =>
+       (a.data.sidebar?.order ?? 999) - (b.data.sidebar?.order ?? 999) ||
+       a.data.title.localeCompare(b.data.title, 'es')
+   );
+---
+
+   <ul class="lista-guias">
+     {guias.map((g) => (
+       <li>
+         <a href={`/${g.id}/`}>
+           <strong>{g.data.title}</strong>
+           {g.data.description && <span>{g.data.description}</span>}
+         </a>
+       </li>
+     ))}
+   </ul>
+
+   <style>
+     .lista-guias {
+       list-style: none;
+       padding: 0;
+       margin: 1.5rem 0;
+       display: grid;
+       grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr));
+       gap: 1rem;
+     }
+     li {
+       margin: 0;
+     }
+     a {
+       display: flex;
+       flex-direction: column;
+       gap: 0.4rem;
+       height: 100%;
+       padding: 1.25rem;
+       border: 1px solid transparent;
+       border-radius: 14px;
+       /* Fondo oscuro con borde de degradado celeste → violeta */
+       background:
+         linear-gradient(var(--sl-color-gray-6), var(--sl-color-gray-6)) padding-box,
+         linear-gradient(135deg, #22d3ee, #a855f7) border-box;
+       text-decoration: none;
+       transition: transform 0.2s ease;
+     }
+     a:hover {
+       transform: translateY(-3px);
+     }
+     strong {
+       color: var(--sl-color-white);
+       font-size: 1.1rem;
+     }
+     span {
+       color: var(--sl-color-gray-2);
+       font-size: 0.9rem;
+     }
+   </style>
