@@ -1,0 +1,88 @@
+---
+title: La RED
+description: Explicacion sobre la Red.
+sidebar: { order: 11 }
+---
+
+import { Steps, Tabs, TabItem, Badge, Card, CardGrid, LinkCard } from '@astrojs/starlight/components';
+import TextoImagen from '../../../components/TextoImagen.astro';
+import Grande from '../../../components/Grande.astro';
+import TarjetaLogo from '../../../components/TarjetaLogo.astro';
+
+## Introduccion
+
+La RED es tu fuente principal de recursos y hay un par de cosas a tener en cuenta. 
+ 
+## Eventos de la red
+En la **RED** puedes encontrarte con las siguientes situaciones:
+
+<CardGrid>
+  <TarjetaLogo titulo="Enfrentamiento">
+	 - En ocasiones te enfrentarás a otros Digimon; al derrotarlos obtendrás 1 o más drivers; además, algunos enemigos podrían dropear algún ítem o Driver en específico.
+
+	 - Al reducir la vida del enemigo por debajo del -25%, tendrás más posibilidades de obtener su drop.
+
+	 -  Perder con estos enemigos lastimará a tu digimon.
+	</TarjetaLogo>
+	<TarjetaLogo titulo="Trabajo">
+ 	- Estando en CHILD, podrías encontrarte con algún trabajo; estos se basan en entrar a una URL donde algunas veces tendrás que enfrentarte a otro Digimon. Al vencer, recibirás 50 o 100 bits de recompensa.
+
+	- Perder en estas peleas no enferma a tu digimon, pero tampoco tendrás la recompensa.
+	</TarjetaLogo>
+	<TarjetaLogo titulo="Peleas Clandestinas">
+ 	- Estando en ADULT O PERFECT, podrías encontrarte con alguna pelea clandestina; en estas apostarás 200 bits y al ganar obtendrás 400 de regreso.
+
+	- Perder en estas peleas no enferma a tu digimon, pero tampoco tendrás la recompensa.
+	</TarjetaLogo>
+	<TarjetaLogo titulo="Items">
+	- Algunas veces encontrarás uno o varios objetos; lo que encuentres dependerá de la etapa en la que estés.
+	</TarjetaLogo>
+	<TarjetaLogo titulo="Drivers">
+	- Podrás encontrar drivers en la red.
+	</TarjetaLogo>
+</CardGrid>
+
+## Tier de RED
+
+La **RED** tiene 3 tier de dificultad:
+
+- Low Tier.
+- Mid Tier.
+- High tier.
+
+Cada Tier tiene enemigos más fuertes que la anterior, siendo diferentes y por ende teniendo drops distintos.
+
+El entrenamiento de tu Digimon define a qué Tier de la red entrará al momento de farmear.
+
+| Etapa | Red Low Tier | Red Mid Tier | Red High Tier |
+|:------:|:---------:|:-----------------:|:---------------------:|
+|CHILD|0% - 40%|40% - 60%|60% - 100%|
+|ADULT|0% - 50%|50% - 70%|70% 100%|
+|PERFECT|0% - 50%|50% - 70%|70% 100%|
+
+Puedes mirar los enemigos de cada Tier y sus Drops en la [Página de Rodrigo](https://netdriver-enciclopedia.vercel.app/Enemigosdelared.html)
+
+## Pool de Red
+
+Existen otras variaciones de la RED conocidas como Pool; estas se refieren a los objetos que encontrarás al buscar en la red
+
+Cada pool ofrece objetos y cantidades diferentes a la anterior y se separan de la siguiente manera.
+
+| pool | Errores de crianza |
+|:------:|:---------:|
+|1|0 - 1|
+|2|2 - 3|
+|3|4 - 5|
+|4|6|
+
+Puedes mirar los objetos de cada pool en la [Página de Rodrigo](https://netdriver-enciclopedia.vercel.app/dropsdelared.html)
+
+## Cuidado con el instigador!
+<TextoImagen
+src="/images/guias/red/instigador.png"
+alt="Imagen Numemon"
+lado="derecha">
+Al entrar en la red con Errores de Crianza, existe la posibilidad de que te encuentres con el Instigador (la posibilidad aumenta entre más errores tenga tu Digimon), 
+este es un Digimon sumamente poderoso, el cual no puede ser vencido sin usar estrategias concretas.    
+Al perder contra él, tu Digimon enfermará y te robará parte de tus bits.
+</TextoImagen>

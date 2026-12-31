@@ -138,10 +138,43 @@
      position: relative;
      z-index: 1;
    }  
-  @media (max-width: 600px) {
-    .slide { padding: 1.5rem 3.5rem; }
-    h2 { font-size: 1.4rem; }
+  /* Celular: el banner conserva la proporción de las imágenes */
+  @media (max-width: 700px) {
+  .banner {
+    height: auto;
+    aspect-ratio: 2 / 1;
+    border-radius: 12px;
+    margin-block: 1rem;
   }
+  .slide {
+    padding: 1rem 2.5rem;
+  }
+  h2 {
+    font-size: 1.1rem;
+  }
+  /* Si usas descripciones, se ocultan en celular; quita esta regla si no las usas */
+  p {
+    display: none;
+  }
+  .flecha {
+    width: 2rem;
+    height: 2rem;
+    font-size: 1.2rem;
+  }
+  .izq {
+    left: 0.4rem;
+  }
+  .der {
+    right: 0.4rem;
+  }
+  .puntos {
+    bottom: 0.4rem;
+  }
+  .punto {
+    width: 0.55rem;
+    height: 0.55rem;
+  }
+}
 </style>
 
 <script>
@@ -169,6 +202,18 @@
     banner.addEventListener('mouseleave', () => (pausado = false));
     banner.addEventListener('focusin', () => (pausado = true));
     banner.addEventListener('focusout', () => (pausado = false));
+
+    // Deslizar el dedo: izquierda = siguiente, derecha = anterior
+    let inicioX = null;
+    banner.addEventListener('touchstart', (e) => {
+      inicioX = e.touches[0].clientX;
+    }, { passive: true });
+    banner.addEventListener('touchend', (e) => {
+      if (inicioX === null) return;
+      const diferencia = e.changedTouches[0].clientX - inicioX;
+      if (Math.abs(diferencia) > 40) mostrar(diferencia < 0 ? actual + 1 : actual - 1);
+      inicioX = null;
+    });
 
     // Rota solo si la persona no pidió "reducir movimiento" en su sistema
     const reducir = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
