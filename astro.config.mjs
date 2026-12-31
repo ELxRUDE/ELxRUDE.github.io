@@ -7,6 +7,11 @@
        starlight(
         {
          title: 'Net Driver Guías',
+         logo: {
+          src: './src/assets/net-driver-logo.png',
+          alt: 'Net Driver Guías',
+          replacesTitle: true,
+         },
          customCss: ['./src/styles/custom.css'],
          components: {
             Head: './src/components/Head.astro',
@@ -20,10 +25,6 @@
            {
              label: 'Guías avanzadas',
              items: [{ autogenerate: { directory: 'guias-avanzadas' } }],
-           },
-           {
-             label: 'Información extra',
-             items: [{ autogenerate: { directory: 'informacion-extra' } }],
            },
          ],
        }),
