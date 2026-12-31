@@ -2,5 +2,13 @@
 import Default from '@astrojs/starlight/components/Head.astro';
 ---
 
+<script is:inline>
+  // Fuerza siempre el tema oscuro, sin importar la preferencia del visitante
+  try {
+    localStorage.setItem('starlight-theme', 'dark');
+  } catch (e) {}
+  document.documentElement.dataset.theme = 'dark';
+</script>
+
 <Default {...Astro.props}><slot /></Default>
 <script is:inline src="/menu-lateral.js" defer></script>

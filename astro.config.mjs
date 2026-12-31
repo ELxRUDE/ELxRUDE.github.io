@@ -2,12 +2,15 @@
    import starlight from '@astrojs/starlight';
 
    export default defineConfig({
+    site: 'https://ELxRUDE.github.io',
      integrations: [
-       starlight({
+       starlight(
+        {
          title: 'Net Driver Guías',
          customCss: ['./src/styles/custom.css'],
          components: {
             Head: './src/components/Head.astro',
+            ThemeSelect: './src/components/ThemeSelect.astro',
          },
 		 sidebar: [
            {

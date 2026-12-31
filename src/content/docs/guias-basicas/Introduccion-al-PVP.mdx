@@ -1,0 +1,234 @@
+---
+title: Introducción al PVP
+description: Lo básico para usar drivers.
+sidebar: { order: 4 }
+---
+
+import { Steps, Tabs, TabItem, Badge, Card, CardGrid, LinkCard } from '@astrojs/starlight/components';
+import TextoImagen from '../../../components/TextoImagen.astro';
+import Grande from '../../../components/Grande.astro';
+import TarjetaLogo from '../../../components/TarjetaLogo.astro';
+
+## Introducción
+
+Esta guía busca darte las bases para el pvp, dándote las bases y explicándote aspectos clave del funcionamiento de los Drivers.
+
+----
+
+## ¿Qué son los drivers?
+
+Los drivers son lo que equiparemos a nuestro Digimon para enfrentarnos a otros jugadores en el pvp, estos pueden comprarse en la tienda
+o conseguirse en la red.  
+![Ciclo de evolución en Net Driver](/images/guias/introduccion-al-pvp/explicaciondrivers.png)
+Los drivers consumen parte de tu carga disponible al ser equipados, teniendo una carga máxima de 50 que puedes utilizar y
+estando limitado a máximo 5 Drivers equipados a la vez.
+
+Cada Driver cuenta con las siguientes partes:
+- La carga que consumen
+- Los usos restantes.  
+Cada combate en el pvp o en la red reduce en 1 los usos restantes, con la excepcion de algunos que se consumen con cada visita a la red,
+como por ejemplo el Driver de **Agumon Hakase**
+- El color del Driver
+- Su nombre.
+- Tier de activación.  
+La tier más baja se activa primero.
+- Su efecto. 
+
+<Grande tamano="1.6em" color="#FFEB3B" peso="700">Orden de activación</Grande>
+
+Los Drivers se activan de izquierda a derecha, activando primero los Drivers con tier más baja del digimon más rápido.  
+Esto quiere decir que un Driver tier 0 se activará antes que los Drivers tier 1 en adelante sin importar qué digimon sea más rápido.  
+Sin embargo,  si ambos jugadores tienen Drivers tier 0 se activará primero el del digimon más rápido.
+
+:::tip[**TIP**]
+ Ten en cuenta que un Driver ya activado no puede ser deshabilitado.
+:::
+
+----
+
+## Aprende a buildear
+Lo más importante es crear una buena sinergia entre tus Drivers, el Digimon que estés criando y la manera en que lo entrenes.  
+Para esto necesitas identificar los puntos fuertes de tu Digimon y el objetivo de tu build, ya sea buscar un omnibufo alto o apoyar
+una dinámica en específico.
+
+<Grande tamano="1.6em" color="#FFEB3B" peso="700">Sinergia entre Drivers</Grande>
+
+El enfoque más básico es equipar drivers que se ayuden entre sí o busquen un mismo objetivo.
+
+![Ciclo de evolución en Net Driver](/images/guias/introduccion-al-pvp/buenejemplo.png)
+
+Mira **Quick Fingers** por ejemplo, por sí solo no hará nada, pero brillará al equiparse con otros Drivers tales como **Lucky Roll**.  
+ forzando su activación y quitando el azar de en medio.  
+En este caso un driver complementa al otro y te permite aprovechar ambos, dándote una buena sinergia.
+
+Caso contrario a este otro ejemplo.
+![Ciclo de evolución en Net Driver](/images/guias/introduccion-al-pvp/malejemplo.png)
+Aquí ambas condiciones entran en conflicto impidiéndote aprovechar ambos drivers a la vez, y dando una mala combinación
+
+:::tip[**TIP**]
+Siempre revisa las condiciones de activación de cada driver al equiparlo.
+:::
+
+<Grande tamano="1.6em" color="#FFEB3B" peso="700">Sinergia con tu Digimon.</Grande>
+
+ Tu Digimon tendrá puntos fuertes, entrénalo y equípalo para aprovecharlo al máximo.
+
+![Gold Guardromon y el Driver Best Offensive](/images/guias/introduccion-al-pvp/gold.png)
+Gold guardromon por ejemplo es un digimon con una defensa muy alta, siendo este uno de sus puntos fuertes,
+sabiendo esto, puedes planear tu estrategia para sacarle partido con drivers como **Best Offensive** utilizando su
+alta defensa como fuente de daño principal, entrenándolo de manera que el ATAQUE
+quede en segundo plano, enfocándote en entrenar la VELOCIDAD y el HP de la manera que más te convenga,
+creando una sinergia entre tu digimon, sus  drivers y la manera en que lo entrenas.
+
+:::tip[**TIP**]
+ Un mismo digimon puede jugarse con varias estrategias distintas, siempre que aproveches sus puntos fuertes. 
+:::
+
+
+<Grande tamano="1.6em" color="#FFEB3B" peso="700">Drivers únicos</Grande>
+
+Cada Digimon tiene un driver único y muchas veces puedes basar tu estrategia en apoyarlo.
+
+<TextoImagen
+src="/images/guias/introduccion-al-pvp/loveserenade.png"
+alt="Driver Love serenade"
+lado="derecha">
+  Tomemos por ejemplo el Driver único de Etemon:  
+  **Love Serenade**
+
+  En este caso, al ser un Driver tan bueno puedes basar tu estrategia en él y buscar una sinergia que lo apoye de la siguiente manera.
+  - Equipando Drivers que aumenten tu probabilidad de golpe crítico o los fuercen.
+  - Entrenando tu Digimon enfocado en velocidad para aumentar su probabilidad de golpe crítico natural.
+
+  De esta manera todo gira en torno a dar la mayor cantidad de golpes críticos posibles
+</TextoImagen>
+
+:::tip[**TIP**]
+ Puedes crear una copia extra del Driver único de tu Digimon actual instalando 25 usos azules.
+ [Aquí puedes aprender más sobre las instalaciones de drivers](/guias-basicas/instalacion/).
+:::
+
+<Grande tamano="1.6em" color="#FFEB3B" peso="700">Contramedidas</Grande>
+
+Ninguna build o digimon es invencible, todo tiene algo que puede jugarle en contra.
+
+![Liquid cooling y Overdose](/images/guias/introduccion-al-pvp/liquidoverdose.png)
+
+Tomemos el ejemplo **Liquid cooling** e imaginemos que tu build se basa en aprovechar la curación. Quedarías vulnerable
+ante **Overdose** lastimándote cada vez que te curas.  
+
+![Ciclo de evolución en Net Driver](/images/guias/introduccion-al-pvp/remp.png)
+
+
+Aun así, puedes hacer frente a esto, utilizando **Destroy R** en caso de que tu rival lleve solo 1 driver rojo o
+**EMP** para deshabilitar todos los drivers rojos que lleve.  
+<TextoImagen
+src="/images/guias/introduccion-al-pvp/foreverred.png"
+alt="Driver Dorever Red"
+lado="izquierda">
+E incluso así tu rival podría llevar **Forever red** evitando tu **EMP** y dejando **Destroy R** en algo al azar.  
+</TextoImagen>
+Es tu trabajo decidir cómo proteger tu build y/o qué implementar para molestar al Rival.
+
+<Grande tamano="1.6em" color="#FFEB3B" peso="700">Conclusión</Grande>
+
+La mejor manera de salir bien parado en el **PVP** es mirar qué tienes a tu disposición antes de lanzarte y qué tanto provecho
+le sacarás a tu build.  
+¿A qué tipo de Digimon podrías apoyar con los drivers que tienes?  
+¿Cuentas con drivers azules suficientes para crear copias del driver único de algún Digimon?
+
+Uno de los mejores consejos que puedes recibir es **No tengas miedo a acumular Drivers**, es mejor guardar ciertos drivers
+para sacarles mucho más provecho después que gastarlos en un intento desesperado para salvar una run.  
+Drivers de curación por ejemplo ganan mucho más valor en Digimon enfocados al HP que en Digimon con HP baja.
+
+Una de las mejores maneras de aprender a combinar drivers es mirar tu historial de peleas y el del pvp, intenta entender
+¿por qué ganaste o perdiste?, ¿qué hizo la diferencia?
+:::tip[**TIP**]
+ Con la gran cantidad de drivers y combinaciones es difícil aprenderlo todo de golpe, no te agobies y aprende poco a poco.
+:::
+
+----
+## Palabras clave
+<Grande tamano="1.6em" color="#FFEB3B" peso="700">Destruir</Grande>
+
+Destruir un driver evita que este se active.  
+Destruir no es igual a Deshabilitar, algunos drivers especifican una u otra para su activación.
+<Grande tamano="1.6em" color="#FFEB3B" peso="700">Deshabilitar</Grande>
+
+Deshabilitar un driver evita que este se active.  
+Destruir no es igual a Deshabilitar, algunos drivers especifican una u otra para su activación.
+
+<Grande tamano="1.6em" color="#FFEB3B" peso="700">Robar</Grande>
+
+Quita un driver al rival siempre que tengas espacio para ese Driver.
+
+<Grande tamano="1.6em" color="#FFEB3B" peso="700">Buffo</Grande>
+
+Un aumento a alguna estadística.
+
+<Grande tamano="1.6em" color="#FFEB3B" peso="700">Omni-Buffo</Grande>
+
+Un aumento a todas las estadísticas
+
+<Grande tamano="1.6em" color="#FFEB3B" peso="700">Debuffo</Grande> 
+
+Disminución de las estadísticas
+
+<Grande tamano="1.6em" color="#FFEB3B" peso="700">Evolucionar</Grande>
+
+Cuando un driver menciona que evoluciona se refiere a que al cumplir la condición este mismo
+cambia y adquiere efectos extras
+
+<Grande tamano="1.6em" color="#FFEB3B" peso="700">Intercambiar</Grande>
+
+Cambia el driver mencionado por uno del rival.
+
+<Grande tamano="1.6em" color="#FFEB3B" peso="700">Estadísticas  o Estadísticas Base</Grande>
+Se refiere a las estadisticas que tiene un digimon de manera natural, sin contar las estadisticas adquiridas con el entrenamiento.
+Los Digimon se separan en las siguientes categorías:
+   - Super Low Tier, Low Tier, Mid Tier Y High Tier.  
+   Cada categoría teniendo más estadísticas base que la anterior.
+
+<Grande tamano="1.6em" color="#FFEB3B" peso="700">Entrenamiento</Grande>
+Se refiere al porcentaje de entrenamiento de tu digimon.
+----
+## Ejemplos de builds
+Estas son algunas builds básicas y simples para entender un poco más lo anterior.
+
+<Grande tamano="1.6em" color="#FFEB3B" peso="700">Blue Period</Grande>
+![Ejemplo de build con Blue period](/images/guias/introduccion-al-pvp/blueperiod.png)
+
+Se usa junto a 4 drivers rojos para conseguir un 20% de omnibufo.  
+Procura usar Drivers rojos que no pienses usar, sus efectos no se activarán y podrías desperdiciar un driver útil.
+:::tip[**TIP**]
+ Aunque no lo diga el driver, no puedes activar 2 **Blue Period** a la vez, solo se activa 1.
+:::
+
+<Grande tamano="1.6em" color="#FFEB3B" peso="700">Silver bullet</Grande>
+![Ejemplo de build con Silver Bullet](/images/guias/introduccion-al-pvp/silverbullet.png)
+La condición de Silver Bullet pide que falles los 4 primeros turnos.  
+**Warning Shot** asegura que tú y tu rival fallen el primer turno y **Pacifist** hace lo mismo
+dependiendo de la posición en la que esté, en este caso estando en la posición 2, 3 y 4, activándose en esos turnos y 
+dejando que la pelea se decida en un único golpe en el que tú tendrás ventaja al ser un crítico asegurado con daño extra que no puede fallar
+gracias a **Silver Bullet**.
+:::tip[**TIP**]
+ Esta build puede fallar si tu digimon no cuenta con el ataque suficiente.
+:::
+
+<Grande tamano="1.6em" color="#FFEB3B" peso="700">Advance Tactics</Grande>
+![Ejemplo de build con Advanced Tactics](/images/guias/introduccion-al-pvp/advanced.png)
+La mejor forma de aprovecharlo es combinándolo con **Bug** bufeándote y reduciendo las estadísticas del rival al mismo tiempo.
+
+<Grande tamano="1.6em" color="#FFEB3B" peso="700">Void power</Grande>
+![Ejemplo de build con Void Power](/images/guias/introduccion-al-pvp/voidpower.png)
+Usaremos Drivers de coste 0 para cumplir su condición y obtener un buff
+:::tip[**TIP**]
+ Aunque no lo diga el driver, no puedes activar 2 **Void Power** a la vez, solo se activa 1.
+:::
+<Grande tamano="1.6em" color="#FFEB3B" peso="700">Self-Destruct Button</Grande>
+![Ejemplo de build con Self-Destruct Button ](/images/guias/introduccion-al-pvp/selfdestruct.png)
+Equipa drivers que quieras desechar, llena la carga al máximo y evita usar cosas valiosas.
+:::tip[**TIP**]
+ Aunque no lo diga el driver, no puedes activar 2 **Self-Destruct Button** a la vez, solo se activa 1.
+:::
+----

@@ -1,0 +1,231 @@
+---
+title: Evoluciona
+description: Explicación de requerimientos y consejos.
+sidebar: { order: 5 }
+---
+
+import { Steps, Tabs, TabItem, Badge, Card, CardGrid, LinkCard } from '@astrojs/starlight/components';
+import TextoImagen from '../../../components/TextoImagen.astro';
+import Grande from '../../../components/Grande.astro';
+import TarjetaLogo from '../../../components/TarjetaLogo.astro';
+
+## Introducción
+La mayoría de Digimon tiene varias opciones en las cuales evolucionar, y la manera en que se define esto es principalmente por
+la crianza y el desempeño en pvp.
+
+Afortunadamente existe la página de **Rodrigo**.
+En ella podrás revisar todos los requisitos para cada evolución y usar sus herramientas para asegurarte de obtener el Digimon que buscas.
+[![Imagen de la página de Rodrigo](/images/guias/evoluciona/paginarodrigo.png)](https://netdriver-enciclopedia.vercel.app/index.html)
+
+----
+<Grande tamano="1.6em" color="#FFEB3B" peso="700">Tiempo de vida</Grande>
+
+Cada etapa de tu Digimon tiene un tiempo de vida distinto y al terminarse evolucionará a la siguiente etapa si cumple las condiciones adecuadas.  
+Este puede ser ampliado y reducido con ciertos ítems a un máximo de 8 días, con excepción de **Chamblemon** que solo puede vivir 5 días
+y los **Ultimate** que pueden alcanzar 9 días.
+
+Un Digimon que llegue a perfect sin alterar su tiempo de vida puede vivir de forma natural casi 5 días, y este tiempo cuenta desde que nace,
+esto quiere decir que para el momento en que evolucione a perfect ya habrá vivido 44 horas con 30 minutos.
+
+<CardGrid>
+  <TarjetaLogo titulo="BABY l" logo="/images/iconos/botamon.png" alt="botamon chibi">
+	 - 10 Minutos.
+	</TarjetaLogo>
+
+  <TarjetaLogo titulo="BABY ll" logo="/images/iconos/koromon2.png" alt="koromon chibi">
+   - 20 Minutos.
+	 </TarjetaLogo>
+
+  <TarjetaLogo titulo="CHILD" logo="/images/iconos/kokuwamon.png" alt="kokuwamon chibi">
+	 - 20 Horas.
+	 </TarjetaLogo>
+
+  <TarjetaLogo titulo="ADULT" logo="/images/iconos/tyranomon.png" alt="tyranomon chibi">
+	- 24 Horas.
+	</TarjetaLogo>
+
+  <TarjetaLogo titulo="PERFECT" logo="/images/iconos/triceramon.png" alt="triceramon chibi">
+	- 72 Horas.
+	</TarjetaLogo>
+
+  <TarjetaLogo titulo="ULTIMATE" logo="/images/iconos/dinomon.png" alt="dinomon chibi">
+	- Agrega 24 Horas de vida al tiempo de vida disponible del perfect del que evolucionó.
+	</TarjetaLogo>
+
+</CardGrid>
+
+----
+## Parámetros a tener en cuenta
+
+<Grande tamano="1.6em" color="#FFEB3B" peso="700">Win Rate</Grande>
+<TextoImagen
+    src="/images/guias/evoluciona/evolucion.png"
+    alt="Gráfico de evolución"
+    lado="derecha">
+   Por norma general tu Digimon requerirá un mínimo de **PELEAS** y **WINRATE** a partir de child, el cual dependerá de la etapa de tu Digimon y 
+   la evolución que estés buscando.
+
+	 La gran mayoría de Digimon puede acceder a evoluciones de Low tier, Mid tier y High tier, siendo las High y Mid tier las que piden un Winrate mayor
+	 usualmente.
+</TextoImagen>
+:::tip[**TIP**]
+Que un Digimon sea high o low tier no define qué tan bueno o malo sea, solo define qué tan altas son sus estadísticas base.
+:::
+
+<Tabs>
+  <TabItem label="CHILD">
+	  <TextoImagen
+    src="/images/iconos/agumonblack.png"
+    alt="icono chibi agumon black"
+    lado="derecha">
+     <Grande tamano="1.3em" color="#ffffff" peso="500">**Peleas Mínimas**</Grande>
+		   - 15
+
+     <Grande tamano="1.3em" color="#ffffff" peso="500">**Winrate Low Tier**</Grande>
+     	 - 50%
+
+      <Grande tamano="1.3em" color="#ffffff" peso="500">**Winrate High Tier**</Grande>
+       - 60%
+	  </TextoImagen>
+  </TabItem>
+	<TabItem label="ADULT">
+	  <TextoImagen
+    src="/images/iconos/tuskmon.png"
+    alt="icono chibi tuskmon"
+    lado="derecha">
+     <Grande tamano="1.3em" color="#ffffff" peso="500">**Peleas Mínimas**</Grande>
+		   - 25
+
+     <Grande tamano="1.3em" color="#ffffff" peso="500">**Winrate Low Tier**</Grande>
+     	 - 60%
+
+      <Grande tamano="1.3em" color="#ffffff" peso="500">**Winrate High Tier**</Grande>
+       - 70%
+	  </TextoImagen>
+	</TabItem>
+	<TabItem label="PERFECT">
+	  <TextoImagen
+    src="/images/iconos/metalgreymonvirus.png"
+    alt="Icono chibi metal greymon virus"
+    lado="derecha">
+     <Grande tamano="1.3em" color="#ffffff" peso="500">**Peleas Mínimas**</Grande>
+		   - 50
+
+     <Grande tamano="1.3em" color="#ffffff" peso="500">**Winrate**</Grande>
+     	 - 80%
+	  </TextoImagen>
+  </TabItem>
+</Tabs>
+
+<Grande tamano="1.6em" color="#FFEB3B" peso="700">Errores de Crianza</Grande>
+
+Los Errores de crianza son principalmente consecuencia de descuidar a tu Digimon y pueden ser la causa de
+arruinar tus planes.  
+Algunas evoluciones piden 0, otras 1 o más, por lo que es importante tener en cuenta esto al momento de evolucionar.
+
+<Grande tamano="1.6em" color="#ffffff" peso="500">¿Cómo se consiguen?</Grande>
+- Usando una **Píldora** en un Digimon con alimento en 0.
+- Cada que el Vínculo llega a -50.
+- Entrenando cuando la Estamina está en 100 o cuando el próximo entrenamiento supera los 100 de Estamina.
+- Usando un **Hongo del caos**.
+- Dejando al digi sin alimento un tiempo.
+- Entrenando cuando el alimento está en 0.
+- Juntando 3 excrementos en pantalla.
+
+<Grande tamano="1.6em" color="#ffffff" peso="500">¿Cómo quitarlos?</Grande>
+<TextoImagen
+    src="/images/iconos/inhibidor.png"
+    alt="Imagen de Inhibidor"
+    lado="derecha">
+Usando un Inhibidor, cada Inhibidor quita 1 error y puede comprarse a otros jugadores o rankeando cada temporada.
+</TextoImagen>
+
+<Grande tamano="1.6em" color="#FFEB3B" peso="700">Vínculo</Grande>
+
+Algunos Digimon pedirán como requisito alcanzar 100% del vínculo, nunca llegar a vínculo negativo o incluso llegar a vínculo negativo.
+
+<Grande tamano="1.6em" color="#ffffff" peso="500">¿Cómo aumentarlo?</Grande>
+
+Algunas maneras fáciles de aumentarlo son:
+- Llevando al 100% el Entrenamiento otorga 10 de Vínculo.
+- Usando hongos felices, cada hongo otorga 10 de vínculo (hay probabilidad de que enfermen a tu Digimon)
+- Alimentando con hongos solares o lunares, cada uno otorga 5 de vínculo.
+- Recogiendo su Excremento aumentará en 1.
+- 4 flechas blancas seguidas al entrenar dan 2 de vínculo.
+- 4 flechas blancas dobles seguidas darán 4 de vínculo.
+- Acariciar tu Digimon dará un poco de vínculo (solo 1 vez al día).
+- Cada victoria en el pvp otorga 1 de vínculo.
+
+<Grande tamano="1.6em" color="#ffffff" peso="500">¿Cómo reducirlo?</Grande>
+
+Algunas maneras fáciles de reducirlo son:
+- Dejando un excremento en pantalla por unos minutos.
+- Usando carne Anómala (Excepto en ciertos Digimon).
+- Alimentando con Verdura congelada (Excepto a los Digimon de hielo).
+- Fracasar un entrenamiento.
+
+<Grande tamano="1.6em" color="#FFEB3B" peso="700">Peso</Grande>
+
+Cada evolución disponible tiene un margen de peso en el que tu Digimon tiene que cumplir para poder evolucionar.  
+Asimismo, el peso de 2 evoluciones puede solaparse, para esto se te recomienda que uses la calculadora de Rodrigo y evites errores desafortunados.
+
+<Grande tamano="1.6em" color="#FFEB3B" peso="700">Entrenamiento</Grande>
+
+Ciertas especies de Digimon piden un mínimo o un máximo de entrenamiento, pasarse o no llegar puede hacernos evolucionar en algo más o
+incluso fallar la evolucion.
+
+Igualmente puede ser relevante qué stat fue el más entrenado o si el entrenamiento fue equilibrado.
+
+<Grande tamano="1.6em" color="#FFEB3B" peso="700">Programs</Grande>
+<TextoImagen
+ src="/images/guias/evoluciona/koromon-agumonblack.png"
+ alt="Gráfico de evolución koromon a black agumon"
+ lado="derecha">
+  Ciertas evoluciones necesitan un Program específico equipado al momento de evolucionar, por ejemplo: tener el virus program equipado en
+  koromon al momento de evolucionar y cumpliendo los requisitos para un Agumon dará como resultado un Agumon Black.
+</TextoImagen>
+
+----
+## Side Evolution.
+La side evolution es cuando un Digimon evoluciona pero se mantiene en la misma etapa.  
+Por ejemplo un **Numemon** que pase a ser **Geremon**.  
+Ambos son Digimon de etapa ADULT a pesar de haber evolucionado.  
+Esto tiene beneficios importantes, **REINICIAN TU WINRATE** Y **AUMENTAN EL TIEMPO DE VIDA** de tu Digimon, además de que puedes obtener
+un Digimon con estadísticas acomodadas de mejor forma para tus estrategias o Drivers únicos que pueden ser útiles.
+![Side Evolution de un Numemon a un Geremon](/images/guias/evoluciona/numemon-side.png)
+Las Side necesitan un detonante, este puede ser equipar un program en especial, instalar un driver en específico o dar ciertos alimentos,
+por mencionar algunos.
+En el ejemplo anterior el Trash Program detonó la Side de **Numemon** a **Geremon**.
+
+El tiempo de vida que otorga la Side varía en cada etapa de la siguiente manera:
+<CardGrid>
+<TarjetaLogo titulo="CHILD" logo="/images/iconos/kokuwamon.png" alt="kokuwamon chibi">
+	 - 4 Horas.
+	 </TarjetaLogo>
+
+  <TarjetaLogo titulo="ADULT" logo="/images/iconos/tyranomon.png" alt="tyranomon chibi">
+	- 8 Horas.
+	</TarjetaLogo>
+
+  <TarjetaLogo titulo="PERFECT" logo="/images/iconos/triceramon.png" alt="triceramon chibi">
+	- 24 Horas. (Excepto Monzaemon, cada side le otorga 12 Horas)
+	</TarjetaLogo>
+</CardGrid>
+----
+
+## Consejos Finales.
+
+Al principio toda esta información puede sonar a mucho que tener en cuenta, pero es más fácil de lo que parece.  
+Enfócate en entrenar a tu Digimon y buildearte correctamente.
+Prioriza revisar si la evolución que buscas conseguir requiere algún entrenamiento en específico y evita los errores de crianza.
+
+No entres al PVP hasta que tu Digimon esté entrenado por completo y falte poco para evolucionar, es más fácil mantener un winrate con las
+peleas mínimas necesarias.  
+Asimismo, procura no entrar cada que tengas una notificación si no estás listo para el pvp. Por la forma en que funciona el matchmaking es fácil conseguir 2
+peleas AFK cada que cierres el juego, pero rara vez tendrás más; sabiendo eso es mejor evitar abrir el juego en las primeras horas para
+minimizar las posibles derrotas.
+
+Siempre ten una build de drivers equipada.
+
+Y lo más importante <Grande tamano="1.3em" color="#ffffff" peso="500">[Utiliza la página de Rodrigo.](https://netdriver-enciclopedia.vercel.app/index.html)</Grande>
+Usa sus herramientas para asegurar la evolución que quieras.

@@ -1,0 +1,64 @@
+---
+title: Guía de Cultivos
+description: Aprende cómo aprovechar tu granja.
+sidebar: { order: 8 }
+---
+
+import { Steps, Tabs, TabItem, Badge, Card, CardGrid, LinkCard } from '@astrojs/starlight/components';
+import TextoImagen from '../../../components/TextoImagen.astro';
+import Grande from '../../../components/Grande.astro';
+import TarjetaLogo from '../../../components/TarjetaLogo.astro';
+
+## Fertilizantes
+
+Lo más importante para aprovechar tu granja es usar Fertilizantes.  
+Al comienzo puedes utilizar el excremento de tu digimon, pero adquiere fertilizantes cuanto antes.
+<CardGrid>
+  <TarjetaLogo titulo="Excremento" logo="/images/iconos/caca.png" alt="Icono de caca">
+  - Usarlo como fertilizante hace crecer el cultivo 10% más rápido.
+  </TarjetaLogo>
+  <TarjetaLogo titulo="Fertilizante A" logo="/images/iconos/fertilizante-a.png" alt="Icono de Fertilizante A">
+  - Usarlo como fertilizante hace crecer el cultivo 60% más rápido.
+
+  - Puedes comprarlo en la tienda; se vende los lunes por 25 - 32 bits.
+  </TarjetaLogo>
+  <TarjetaLogo titulo="Fertilizante B" logo="/images/iconos/fertilizante-b.png" alt="Icono de Fertilizante B">
+  - Usarlo como fertilizante duplica la cosecha.
+
+  - Puedes comprarlo en la tienda; se vende los jueves por 160 - 208 bits.
+  </TarjetaLogo>
+</CardGrid>
+
+Utiliza el fertilizante A para cultivos que quieras amasar rápido, cosas como zanahorias, nuez, papa, etc.
+
+El fertilizante B es mejor para duplicar la cosecha de objetos difíciles o raros de conseguir, cosas como Limones, Bellotas de Oro,
+Hongos Extraños, etc.
+
+Si bien estas son recomendaciones, todo depende de la manera que quieres jugar o la que mejor se te acomode.
+
+## Guía de cultivos
+
+| Cultivo | Tiempo de cosecha | Condiciones | Resultados posibles |
+|:------:|:---------:|:-----------------:|:---------------------:|
+| ![Zanahoria](/images/guias/cultivos/zanahoria.png) Zanahoria | 2 h | ninguna | ![Zanahoria](/images/guias/cultivos/zanahoria.png) 2 zanahorias|
+|  |  | Baja probabilidad al cosechar una Zanahoria| ![Mega Zanahoria](/images/guias/cultivos/megazanahoria.png) Mega Zanahoria |
+| ![Verdura](/images/guias/cultivos/verdura.png) Verdura | 2 h | ninguna | ![Verdura](/images/guias/cultivos/verdura.png) 2 Verduras|
+|  |  | Baja probabilidad al cosechar una Verdura| ![Mega Verdura](/images/guias/cultivos/megaverdura.png) Mega Verdura |
+|  | | Cosechando una Verdura mientras crías un Digimon tipo hielo | ![Verdura Congelada](/images/guias/cultivos/verduracongelada.png) 2 Verduras Congeladas|
+| ![Papa](/images/guias/cultivos/papa.png) Papa | 4 h | ninguna | ![Papa](/images/guias/cultivos/papa.png) 3 Papas|
+| ![Bellota](/images/guias/cultivos/bellota.png) Bellota | 4 h | ninguna | ![Bellota](/images/guias/cultivos/bellota.png) 3 Bellotas|
+|  |  | Baja probabilidad al cosechar una Bellota| ![Bellota de Oro](/images/guias/cultivos/bellotadeoro.png) Bellota de Oro |
+| ![Bellota de Oro](/images/guias/cultivos/bellotadeoro.png) Bellota de Oro | 12 h | ninguna | ![Bellota](/images/guias/cultivos/bellotadecristal.png) Bellota de Cristal|
+| ![Carne](/images/guias/cultivos/carne.png) Carne | 2 h | ninguna | ![Carne Grande](/images/guias/cultivos/carnegrande.png) Carne Grande|
+| ![Carne Grande](/images/guias/cultivos/carnegrande.png) Carne Grande | 3 h | ninguna | ![Solomillo](/images/guias/cultivos/solomillo.png) Solomillo|
+| ![Solomillo](/images/guias/cultivos/solomillo.png) Solomillo | 1 h | ninguna | ![Carne anómala](/images/guias/cultivos/carneanomala.png) Carne anómala|
+| ![Champiñón](/images/guias/cultivos/champiñon.png) Champiñón | 3 h | ninguna | ![Champiñón](/images/guias/cultivos/champiñon.png) 2 Champiñones|
+|  |  | Baja probabilidad al cosechar un Champiñón| ![Champiñón Feliz](/images/guias/cultivos/champiñonfeliz.png) Champiñón Feliz |
+|  | | Cosechando un champiñón mientras crías un Digimon tipo hielo | ![Champiñón Congelado](/images/guias/cultivos/champiñoncongelado.png) 3 Champiñones Congelados|
+| ![Champiñón Feliz](/images/guias/cultivos/champiñonfeliz.png) Champiñón Feliz | 4 h | ninguna | ![Seta del Caos](/images/guias/cultivos/setadelcaos.png) Seta del Caos |
+| ![Champiñón Congelado](/images/guias/cultivos/champiñoncongelado.png) Champiñón Congelado | 4 h | ninguna | ![Champiñón](/images/guias/cultivos/champiñon.png) 3 Champiñones |
+| ![Manzana](/images/guias/cultivos/manzana.png) Manzana | 3 h | ninguna | ![Manzana Azul](/images/guias/cultivos/manzanaazul.png) Manzana Azul |
+|  |  | Baja probabilidad al cosechar una manzana | ![Manzana Afortunada](/images/guias/cultivos/manzanaafortunada.png) Manzana Afortunada |
+| ![Manzana Afortunada](/images/guias/cultivos/manzanaafortunada.png) Manzana Afortunada| 3 h | ninguna | ![Manzana Verde](/images/guias/cultivos/manzanaverde.png) Manzana Verde |
+| ![Hongo Extraño](/images/guias/cultivos/hongoextraño.png) Hongo Extraño | 15 h | ninguna | ![Hongo Magnífico](/images/guias/cultivos/hongomagnifico.png) Hongo Magnífico |
+| ![Limón Juzgador](/images/guias/cultivos/limonjuzgador.png) Limón Juzgador | 24 h | ninguna | ![Limón del Juicio](/images/guias/cultivos/limondeljuicio.png) Limón del Juicio |

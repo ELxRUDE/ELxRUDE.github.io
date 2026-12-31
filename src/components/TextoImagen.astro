@@ -1,0 +1,52 @@
+---
+// src: ruta de la imagen, alt: descripción de la imagen
+// lado: 'derecha' (por defecto) o 'izquierda'
+// ancho: ancho de la imagen respecto al bloque, por ejemplo '40%'
+const { src, alt, lado = 'derecha', ancho = '40%' } = Astro.props;
+---
+
+<div
+  class={`texto-imagen ${lado === 'izquierda' ? 'inversa' : ''}`}
+  style={`--ancho-imagen: ${ancho};`}
+>
+  <div class="contenido">
+    <slot />
+  </div>
+  <img src={src} alt={alt} loading="lazy" />
+</div>
+
+<style>
+  .texto-imagen {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    margin: 1.5rem 0;
+  }
+  .inversa {
+    flex-direction: row-reverse;
+  }
+  .contenido {
+    flex: 1;
+    min-width: 0;
+  }
+  img {
+    flex: 0 0 var(--ancho-imagen);
+    max-width: var(--ancho-imagen);
+    height: auto;
+    border-radius: 12px;
+    border: 0;
+  }
+  /* En pantallas pequeñas: una sola columna, imagen debajo del texto */
+  @media (max-width: 40rem) {
+    .texto-imagen,
+    .inversa {
+      flex-direction: column;
+      align-items: stretch;
+    }
+    img {
+      flex: none;
+      max-width: 100%;
+      width: 100%;
+    }
+  }
+</style>

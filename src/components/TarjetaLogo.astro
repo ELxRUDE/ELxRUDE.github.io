@@ -1,0 +1,41 @@
+---
+// titulo: título de la tarjeta; logo: ruta de la imagen; alt: descripción (opcional)
+const { titulo, logo, alt = '' } = Astro.props;
+---
+
+<article class="tarjeta">
+  <p class="encabezado">
+    {logo && <img class="logo" src={logo} alt={alt} />}
+    <span>{titulo}</span>
+  </p>
+  <div class="cuerpo">
+    <slot />
+  </div>
+</article>
+
+<style>
+  .tarjeta {
+    border: 1px solid var(--sl-color-gray-5);
+    background-color: var(--sl-color-black);
+    padding: 1.25rem;
+  }
+  .encabezado {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    margin: 0;
+    font-size: var(--sl-text-h4, 1.25rem);
+    font-weight: 600;
+    color: var(--sl-color-white);
+  }
+  /* Mismo tamaño que el icono de las tarjetas de Starlight */
+  .logo {
+    width: 2em;
+    height: 2em;
+    object-fit: contain;
+    flex-shrink: 0;
+  }
+  .cuerpo {
+    margin-top: 0.75rem;
+  }
+</style>

@@ -11,6 +11,8 @@
   },
   "dependencies": {
     "@astrojs/starlight": "^0.42.10",
+    "@fontsource-variable/lexend": "^5.3.1",
+    "@fontsource-variable/montserrat": "^5.3.1",
     "astro": "^7.3.6",
     "sharp": "^0.35.3"
   }

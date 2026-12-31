@@ -1,0 +1,7 @@
+---
+// tamano: tamaño relativo al texto que lo rodea (1.5em = una vez y media más grande)
+// color y peso son opcionales
+const { tamano = '1.4em', color, peso } = Astro.props;
+const estilo = `font-size: ${tamano};` + (color ? ` color: ${color};` : '') + (peso ? ` font-weight: ${peso};` : '');
+---
+<span style={estilo}><slot /></span>

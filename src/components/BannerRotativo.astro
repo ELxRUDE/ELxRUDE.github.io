@@ -2,23 +2,17 @@
 // Aquí defines las guías destacadas. Cambia los textos y enlaces a tu gusto.
   const slides = [
     {
-     enlace: '/informacion-extra/',
-     imagen: '/images/banner/Toy-program.jpg',
+     enlace: '/inicio-rapido/',
+     imagen: '/images/banner/inicio-rapido.jpg',
      alt: 'Banner de Toy Program',
     },
     {
-     enlace: '/guias-basicas/',
-     imagen: '/images/banner/Guias-basicas.jpg',
+     enlace: '/introduccion-al-pvp/',
+     imagen: '/images/banner/introduccion-al-pvp.jpg',
      alt: 'Banner de Guías básicas',
    },
-    {
-     enlace: '/guias-avanzadas/',
-     imagen: '/images/banner/Guias-avanzadas.jpg',
-     alt: 'Banner de Guías avanzadas',
-    },
    ];
 ---
-// html
 <section class="banner" aria-roledescription="carrusel" aria-label="Guías destacadas">
   <div class="slides">
            {slides.map((s, i) => (

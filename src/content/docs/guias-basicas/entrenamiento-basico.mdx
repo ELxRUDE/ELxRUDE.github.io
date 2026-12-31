@@ -1,0 +1,533 @@
+---
+title: Entrenamiento básico
+description: Aprende a entrenar un digimon al 100% en cada etapa y qué ítems necesitas.
+sidebar: { order: 3 }
+---
+
+import { Steps, Tabs, TabItem, Badge, Card, CardGrid, LinkCard } from '@astrojs/starlight/components';
+import TextoImagen from '../../../components/TextoImagen.astro';
+import Grande from '../../../components/Grande.astro';
+import TarjetaLogo from '../../../components/TarjetaLogo.astro';
+
+Aprende los métodos para llevar al 100% de entrenamiento a tu Digimon.
+
+## Conceptos básicos
+<details>
+<summary>
+Lo básico a tener en cuenta al entrenar.
+</summary>
+  <CardGrid>
+    <TarjetaLogo titulo="Alimento" logo="/images/iconos/alimento.png" alt="Icono de alimento">
+      -Entrenar con 40% o menos de alimento siempre mostrará 1 flecha blanca.
+
+      -Cada entrenamiento consume 5% de alimento
+
+    </TarjetaLogo>
+
+    <TarjetaLogo titulo="Estamina" logo="/images/iconos/estamina.png" alt="Icono de la estamina">
+      -Cada entrenamiento consume 10 de estamina (algunas veces 5).
+
+      -Si el entrenamiento sobrepasa el 100%, bajará tu vínculo y tendrás 1 error de crianza
+
+    </TarjetaLogo>
+
+    <TarjetaLogo titulo="Flecha roja" logo="/images/iconos/froja.png" alt="Icono de flecha roja">
+      -Entrenamiento fallido.
+
+      -Reduce el vínculo.
+    </TarjetaLogo>
+    <TarjetaLogo titulo="Casilla negra" logo="/images/iconos/cnegra.png" alt="Icono de casilla negra">
+      -Entrenamiento exitoso.
+    </TarjetaLogo>
+    <TarjetaLogo titulo="Flecha blanca" logo="/images/iconos/f.png" alt="Icono de flecha blanca">
+      -Entrenamiento exitoso.
+
+      -Da más entrenamiento que una casilla negra.
+
+      -4 flechas blancas seguidas dan un poco de vínculo.
+    </TarjetaLogo>
+    <TarjetaLogo titulo="Doble flecha blanca" logo="/images/iconos/doblef.png" alt="Icono de doble flecha blanca">
+      -Entrenamiento exitoso.
+
+      -Da más entrenamiento que una flecha blanca.
+
+      -4 doble flechas blancas seguidas dan un poco de vínculo.
+    </TarjetaLogo>
+ </CardGrid>
+
+
+:::tip[**TIP**]
+Evita las flechas rojas y prioriza las blancas.
+:::
+</details>
+
+----
+## Ítems
+<details>
+<summary>
+Objetos utilizados para entrenar.
+</summary>
+<CardGrid>
+    <TarjetaLogo titulo="Píldora" logo="/images/iconos/pildora.png" alt="Icono de píldora">
+      -Reduce el peso en 2.
+
+      -Reduce el alimento (La cantidad depende de la etapa).
+
+      - Puede comprarse en la tienda.
+    </TarjetaLogo>
+    <TarjetaLogo titulo="Zanahoria" logo="/images/iconos/zanahoria.png" alt="Logo de Zanahoria">
+      -Mejora el próximo entrenamiento.
+        - Agrega 1 en ATK si se entrena ATK.
+
+        - Agrega 1 en SPD si se entrena SPD.
+
+        - Agrega 1.3% del HP base si se entrena HP.
+
+      -Reduce el peso en 2.
+
+    </TarjetaLogo>
+    <TarjetaLogo titulo="Mega zanahoria" logo="/images/iconos/mega-zanahoria.png" alt="Icono de mega zanahoria">
+       -Mejora los siguientes 3 entrenamientos.
+        - Agrega 1 en ATK si se entrena ATK.
+
+        - Agrega 1 en SPD si se entrena SPD.
+
+       - Agrega 1.3% del HP base si se entrena HP.
+
+      -Reduce el peso en 3.
+
+    </TarjetaLogo>
+    <TarjetaLogo titulo="Verdura" logo="/images/iconos/verdura.png" alt="Icono de verdura">
+      -Fuerza la aparición de una doble flecha en el siguiente entrenamiento.
+
+      -Peso -3.
+
+      -Da un poco de alimento.
+    </TarjetaLogo>
+    <TarjetaLogo titulo="Mega verdura" logo="/images/iconos/mega-verdura.png" alt="Icono de mega verdura">
+      -Fuerza la aparición de una doble flecha en los siguientes 3 entrenamientos.
+
+      -Reduce el peso en 5
+
+    </TarjetaLogo>
+     <TarjetaLogo titulo="Bellota de Cristal" logo="/images/iconos/bellota-cristal.png" alt="Icono de bellota de cristal">
+      -Al comerla aumenta las estadísticas de la siguiente manera:
+       - 2.5 puntos en ATAQUE.
+       - 2.5 puntos en VELOCIDAD.
+       - 3.2% del HP base.
+
+      -Aumenta el peso en 5.
+
+      -Aumenta el vínculo en 15.
+
+    </TarjetaLogo>
+    <TarjetaLogo titulo="Hongo lunar" logo="/images/iconos/hongolunar.png" alt="Imagen de Hongo lunar">
+     -Aumenta en 5 tu vínculo.
+
+     -Aumenta el peso en 2.
+
+     -Usarlo entre 12 a. m. y 1 a. m. (hora argentina) potencia el siguiente entrenamiento y fuerza 2 flechas blancas.
+
+       - Agrega 3.2 puntos si se entrena el **ATAQUE**.
+
+       - Agrega 3.2 puntos si se entrena la **VELOCIDAD**.
+
+       - Agrega 4.2% del HP base si se entrena el **HP**.
+
+     </TarjetaLogo>
+      <TarjetaLogo titulo="Hongo solar" logo="/images/iconos/hongosolar.png" alt="imagen de Hongo solar">
+        - Aumenta en 5 tu vínculo.
+
+        - Aumenta el peso en 2.
+
+        - Usarlo entre 12 p. m. y 1 p. m. (hora argentina) potencia el siguiente entrenamiento y fuerza 2 flechas blancas.
+
+       -Agrega 3.2 puntos si se entrena el **ATAQUE**.
+
+       -Agrega 3.2 puntos si se entrena la **VELOCIDAD**.
+
+      -Agrega 4.2% del HP base si se entrena el **HP**.
+    </TarjetaLogo>
+    <TarjetaLogo titulo="Tomate milagroso" logo="/images/iconos/tomate-milagroso.png" alt="Icono de tomate milagroso">
+      -Mejora el siguiente entrenamiento (aún más que la zanahoria) y fuerza una doble flecha.
+        - Agrega 2 en ATK si se entrena ATK.
+
+        - Agrega 2 en SPD si se entrena SPD.
+
+        - Agrega 2.6% del HP base si se entrena HP.
+      -Reduce el peso en 1.
+
+    </TarjetaLogo>
+    <TarjetaLogo titulo="Fruta del diablo R" logo="/images/iconos/frutadeldiablor.png" alt="Icono de fruta del diablo R">
+      -Agrega 4 puntos al siguiente entrenamiento exitoso en ataque.
+
+      -Aumenta el peso en 3.
+
+    </TarjetaLogo>
+    <TarjetaLogo titulo="Fruta del diablo A" logo="/images/iconos/frutadeldiabloa.png" alt="Icono de fruta del diablo A">
+      -Agrega 4 puntos al siguiente entrenamiento exitoso en velocidad.
+
+      -Aumenta el peso en 3.
+
+    </TarjetaLogo>
+    <TarjetaLogo titulo="Fruta del diablo V" logo="/images/iconos/frutadeldiablov.png" alt="Icono de la fruta del diablo V">
+      -Agrega 5.6% del HP base al siguiente entrenamiento exitoso en HP.
+
+      -Aumenta el peso en 3.
+
+    </TarjetaLogo>
+    <TarjetaLogo titulo="Limón del Juicio" logo="/images/iconos/limon-del-juicio.png" alt="Icono de limón del juicio">
+
+      - 9% de entrenamiento balanceado instantáneo al comerlo.
+
+      - Puede enfocarse en un stat si antes se come una fruta del diablo.
+
+      - Aumenta 1 año la vida del digimon.
+
+      - Puede matar a tu digimon si este tiene errores de crianza.
+
+      - Aumenta el peso en 8.
+    </TarjetaLogo>
+    <TarjetaLogo titulo="Hongo Magnífico" logo="/images/iconos/hongo-magnifico.png" alt="Icono hongo magnífico">
+      - 30% de entrenamiento balanceado instantáneo al comerlo.
+
+      - Puede enfocarse en un stat si antes se come una fruta del diablo.
+
+      -Aumenta el peso en 30.
+    </TarjetaLogo>
+</CardGrid>
+:::tip[**TIP**]
+El alimento que da cada objeto cambia dependiendo de la etapa del digimon en que se use. 
+:::
+</details>
+----
+
+## Instalación de drivers.
+<details>
+  <summary>
+   Aprovecha tus drivers para acelerar el entrenamiento.
+  </summary>
+   Puedes instalar drivers para aumentar un poco el entrenamiento de un stat.  
+   Esto depende de los usos restantes y el color de drivers instalados.
+   - Si la suma de los usos restantes es entre 1-15, se aumentará el entrenamiento de una estadística.
+
+  <CardGrid>
+    <TarjetaLogo titulo="Instalación roja" logo="/images/iconos/rojo.png" alt="Icono driver rojo">
+     Si los drivers utilizados son rojos, se aumentará el ATK.
+    </TarjetaLogo>
+    <TarjetaLogo titulo="Instalación azul" logo="/images/iconos/azul.png" alt="Icono driver azul">
+     Si los drivers utilizados son azules, se aumentará la VEL.
+    </TarjetaLogo>
+    <TarjetaLogo titulo="Instalación verde" logo="/images/iconos/verde.png" alt="Icono driver verde">
+     Si los drivers utilizados son verdes, se aumentará el HP.
+    </TarjetaLogo>
+    <TarjetaLogo titulo="Instalación amarilla" logo="/images/iconos/amarillo.png" alt="Icono driver amarillo">
+     Si los drivers utilizados son amarillos, se aumentará un stat al azar.
+    </TarjetaLogo>
+  </CardGrid>
+  :::tip[**TIP**]
+   Los drivers blancos y el driver “Chameleon” pueden usarse como un comodín para cualquier instalación.  
+   El resultado dependerá de los usos restantes totales y el color del resto de los drivers instalados.  
+   Para saber más sobre las instalaciones de drivers mira esta guía. 
+  :::
+</details>
+----
+
+## IMPORTANTE
+- Tu digimon deberá tener 0 alimento al comenzar cada guía.
+- Usar una píldora en un digimon con 0 de alimento ocasionará 1 error de crianza.
+- Fallar una flecha blanca o doble flecha blanca puede ocasionar no llegar al 100%.
+----
+
+## Guías 
+<TextoImagen
+src="/images/guias//entrenamiento-basico/botamon.png"
+alt="imagen de botamon"
+lado="derecha"
+    >
+## Baby l
+</TextoImagen>
+<Tabs>
+  <TabItem label="MÉTODO VERDURAS">
+    **Necesitas:** 
+        - 10 Verduras
+    <TextoImagen
+    src="/images/guias/entrenamiento-basico/b1verdura.png"
+    alt="gráfico de pasos para el entrenamiento de baby 1 usando verduras"
+    lado="derecha">
+           <Grande tamano="1.3em" color="#ffffff" peso="500">**Paso 1**</Grande> 
+           - Alimenta con 1 Verdura.
+
+           <Grande tamano="1.3em" color="#ffffff" peso="500">**Paso 2**</Grande> 
+           - Entrena.
+
+           <Grande tamano="1.3em" color="#ffffff" peso="500">**Paso 3**</Grande>
+           - Repite hasta agotar la estamina.     
+    </TextoImagen>
+   </TabItem>
+  <TabItem label="MÉTODO MEGA VERDURAS">
+      **Necesitas:** 
+        - 3 Mega verdura.
+        - 1 verdura.
+    <TextoImagen
+    src="/images/guias/entrenamiento-basico/b1megaverdura.png"
+    alt="gráfico de pasos para el entrenamiento de baby 1 usando mega verduras"
+   lado="derecha">
+          <Grande tamano="1.3em" color="#ffffff" peso="500">**Paso 1**</Grande>
+             - Alimenta con 1 Mega Verdura.
+             - Entrena 3 veces.
+             - Repite 2 veces más.
+
+          <Grande tamano="1.3em" color="#ffffff" peso="500">**Paso 2**</Grande>
+             - Alimenta con 1 verdura.
+             - Entrena.
+     </TextoImagen>
+    </TabItem>
+    <TabItem label="MÉTODO ZANAHORIAS">
+      **Necesitas:**
+      - 5 zanahorias.   
+      - 3 píldoras.
+      <TextoImagen
+       src="/images/guias/entrenamiento-basico/b1zanahoria.png"
+       alt="gráfico de pasos para el entrenamiento de baby 1 usando zanahorias"
+       lado="derecha">
+           <Grande tamano="1.3em" color="#ffffff" peso="500">**Paso 1**</Grande>
+               - Alimenta con 1 Zanahoria.
+               - Entrena 4 veces.
+
+           <Grande tamano="1.3em" color="#ffffff" peso="500">**Paso 2**</Grande>
+               - Alimenta con 1 Zanahoria.
+               - Entrena 3 veces.
+
+           <Grande tamano="1.3em" color="#ffffff" peso="500">**Paso 3**</Grande>
+               - Alimenta con 1 zanahoria.
+               - Entrena.
+               - Repite 2 veces más.
+      </TextoImagen>
+    </TabItem>
+    <TabItem label="MÉTODO MEGA ZANAHORIAS">
+      **Necesitas:**
+      - 2 Mega zanahorias.
+      - 1 Píldora
+      <TextoImagen
+       src="/images/guias/entrenamiento-basico/b1megazanahoria.png"
+       alt="gráfico de pasos para el entrenamiento de baby 1 usando mega zanahorias"
+       lado="derecha">
+        <Grande tamano="1.3em" color="#ffffff" peso="500">**Paso 1**</Grande> 
+        - Alimenta con 1 Mega Zanahoria.
+
+        <Grande tamano="1.3em" color="#ffffff" peso="500">**Paso 2**</Grande>
+        - Entrena 3 veces.
+
+        <Grande tamano="1.3em" color="#ffffff" peso="500">**Paso 3**</Grande>
+        - Alimenta con una Mega Zanahoria.
+
+        <Grande tamano="1.3em" color="#ffffff" peso="500">**Paso 4**</Grande>
+        - Usa una Píldora.
+
+        <Grande tamano="1.3em" color="#ffffff" peso="500">**Paso 5**</Grande>
+        - Entrena 7 veces.
+    </TextoImagen>
+    </TabItem>
+</Tabs>
+:::tip[**TIP**]
+Los métodos de las verduras y las mega verduras son los más económicos y fáciles de usar.
+:::
+---
+<TextoImagen
+src="/images/guias/entrenamiento-basico/koromon.png"
+alt="imagen de koromon"
+lado="derecha">
+## Baby ll
+</TextoImagen>
+<Tabs>
+  <TabItem label="MÉTODO ZANAHORIAS">
+    Necesitas:
+    - 10 Zanahorias.
+    - 8 Píldoras.
+    - 1 Bellota de Cristal o Drivers para instalar.     
+    <TextoImagen
+    src="/images/guias/entrenamiento-basico/bb2zanahorias.png"
+    alt="gráfico de pasos para el entrenamiento de baby 2 usando zanahorias"
+    lado="derecha">
+        <Grande tamano="1.3em" color="#ffffff" peso="500">**Paso 1**</Grande>
+           - Alimenta con 1 Zanahoria y entrena.
+
+           - Repite 1 vez más.
+
+        <Grande tamano="1.3em" color="#ffffff" peso="500">**Paso 2**</Grande>
+           - Alimenta con 1 Zanahoria
+
+           - Usa una Píldora y entrena.
+       
+           - Repite 1 vez más
+
+        <Grande tamano="1.3em" color="#ffffff" peso="500">**Paso 3**</Grande>
+           - Alimenta con 1 Zanahoria y entrena
+
+        <Grande tamano="1.3em" color="#ffffff" peso="500">**Paso 4**</Grande>
+           - Alimenta con 1 zanahoria.
+
+           - Usa 1 Píldora y entrena.
+
+           - Repite 2 veces más.
+
+        <Grande tamano="1.3em" color="#ffffff" peso="500">**Paso 5**</Grande>
+           - Alimenta con 1 Zanahoria y entrena.
+
+        <Grande tamano="1.3em" color="#ffffff" peso="500">**Paso 6**</Grande>
+
+           - Alimenta con 1 Zanahoria.
+
+           - Usa una Píldora y entrena.
+
+        <Grande tamano="1.3em" color="#ffffff" peso="500">**Paso 7**</Grande>
+
+            - Usa una de las siguientes opciones para completar el entrenamiento.
+
+            - Alimenta con 1 Bellota de Cristal.
+
+            - Instalar drivers. 
+     </TextoImagen>
+    </TabItem>
+
+  <TabItem label="MÉTODO MEGA ZANAHORIAS">
+      **Necesitas:**
+      - 10 Zanahorias.
+      - 8 Píldoras.
+      - 1 Bellota de Cristal o Drivers para instalar.
+    <TextoImagen
+     src="/images/guias/entrenamiento-basico/bb2megazanahorias.png"
+     alt="gráfico de pasos para el entrenamiento de baby 2 usando zanahorias"
+     lado="derecha">
+        <Grande tamano="1.3em" color="#ffffff" peso="500">**Paso 1**</Grande>
+           -  Alimenta con 1 Mega Zanahoria.
+           - Entrena 3 veces.
+
+        <Grande tamano="1.3em" color="#ffffff" peso="500">**Paso 2**</Grande>
+           - Alimenta con 1 Mega Zanahoria.
+           - Usa 1 Píldora.
+           - Entrena 3 veces.
+
+        <Grande tamano="1.3em" color="#ffffff" peso="500">**Paso 3**</Grande>
+           - Alimenta con 1 Mega Zanahoria.
+           - Entrena 3 veces.
+
+        <Grande tamano="1.3em" color="#ffffff" peso="500">**Paso 4**</Grande>
+           - Alimenta con 1 Zanahoria.
+           - Usa 1 Píldora.
+           - Entrena.
+
+        <Grande tamano="1.3em" color="#ffffff" peso="500">**Paso 5**</Grande>
+           - Usa una de las siguientes opciones para completar el entrenamiento.
+
+           - Alimenta con 1 Bellota de Cristal.
+
+           - Instalar drivers. 
+    </TextoImagen>
+  </TabItem>
+</Tabs>
+  :::tip[**TIP**]
+ El método de las mega zanahorias es el más fácil de usar.
+:::
+
+----
+
+<TextoImagen
+src="/images/guias/entrenamiento-basico/agumon.png"
+alt="imagen de agumon"
+lado="derecha"
+    >
+## Child
+</TextoImagen>
+
+- La manera más cómoda es aprovechar la hora solar (12pm-1pm hora argentina) o lunar (12am-1am hora argentina) con sus respectivos hongos.  
+Comer un hongo solar o lunar dentro de su respectivo horario mejorará mucho el siguiente entrenamiento y puedes llegar a usar entre 10 y 15 hongos en una sola hora.
+- Sumado a esto, nos apoyaremos en Zanahorias, Mega Zanahorias e instalaciones de Drivers.  
+Siempre puedes usar Tomates Milagrosos o Bellotas de Cristal si lo consideras necesario, pero esto es recomendado usarlo en etapas posteriores.
+
+- En caso de no contar con los ítems mencionados, puedes depender de Zanahorias y Mega Zanahorias, pero el proceso será más largo,
+    llegando a tener que usar alrededor de 40 entrenamientos con Zanahorias.(Suponiendo que llegaste al 100% en las etapas anteriores)
+<TextoImagen
+src="/images/guias/entrenamiento-basico/greymon.png"
+alt="imagen de greymon"
+lado="derecha"
+>
+  ## Adult
+</TextoImagen>
+- El entrenamiento en adulto no es muy diferente a un child, aprovecharemos la hora solar (12pm-1pm hora argentina) o lunar (12am-1am hora argentina) con sus respectivos hongos.  
+Comer un hongo solar o lunar dentro de su respectivo horario mejorará mucho el siguiente entrenamiento y puedes llegar a usar entre 10 y 15 hongos en una sola hora.
+- Complementaremos con Zanahorias, Mega Zanahorias, instalación de Drivers y, si te es posible, Tomates Milagrosos.  
+Podrías usar Bellotas de cristal para acelerar un poco más el proceso, pero eso es bajo tu propio criterio.
+
+- En caso de no contar con los ítems mencionados, puedes depender de Zanahorias y Mega Zanahorias, pero el proceso será más largo,
+    llegando a tener que usar alrededor de 50 entrenamientos con Zanahorias. (Suponiendo que llegaste al 100% en las etapas anteriores)
+
+<TextoImagen
+src="/images/guias/entrenamiento-basico/metalgreymon.png"
+alt="imagen de metal greymon"
+lado="derecha"
+>
+  ## Perfect
+</TextoImagen>
+  Perfect es por mucho la etapa que más tarda en entrenarse, para eso hay 2 métodos por excelencia que acelerarán mucho el proceso.
+<Tabs>
+  <TabItem label="MÉTODO HONGO MAGNÍFICO">
+    Alimentar con un Hongo Magnífico otorga 30% de entrenamiento instantáneo de manera equilibrada (10% a cada stat).
+  
+  Pero ese 30% puede dirigirse a 1 solo stat siguiendo los siguientes pasos
+
+  **Necesitas:**
+   - 1 fruta del diablo.
+   - 1 hongo Magnífico.
+    <TextoImagen
+    src="/images/guias/entrenamiento-basico/mhongo.png"
+    alt="gráfico de pasos para el entrenamiento de Perfect usando Hongo magnífico"
+    lado="derecha">
+      <Grande tamano="1.3em" color="#ffffff" peso="500">**Paso 1**</Grande> Alimentaremos con una Fruta del Diablo.
+       - Fruta del diablo R si queremos enfocarlo en ATK.
+       - Fruta del diablo A si queremos enfocarlo en VEL.
+       - Fruta del Diablo V si queremos enfocarlo en HP.
+    
+      <Grande tamano="1.3em" color="#ffffff" peso="500">**Paso 2**</Grande> Entrena el stat respectivo de la Fruta del Diablo que usaste.
+
+      <Grande tamano="1.3em" color="#ffffff" peso="500">**Paso 3**</Grande> Alimenta con el hongo magnífico.
+    </TextoImagen>
+  </TabItem>
+
+<TabItem label="MÉTODO LIMÓN DEL JUICIO">
+    Alimentar con un Limón del Juicio otorga 9% de entrenamiento instantáneo de manera equilibrada (3% a cada stat).
+  
+  Pero ese 9% puede dirigirse a 1 solo stat siguiendo los siguientes pasos:
+  
+  Necesitas:
+   - 1 Fruta del Diablo.
+   - 1 Limón del Juicio.
+    <TextoImagen
+src="/images/guias/entrenamiento-basico/mlimon.png"
+alt="gráfico de pasos para el entrenamiento de Perfect usando Limones del juicio"
+lado="derecha"
+    >
+      <Grande tamano="1.3em" color="#ffffff" peso="500">**Paso 1**</Grande> Alimentaremos con una Fruta del Diablo.
+       - Fruta del diablo R si queremos enfocarlo en ATK.
+       - Fruta del diablo A si queremos enfocarlo en VEL.
+       - Fruta del Diablo V si queremos enfocarlo en HP.
+    
+      <Grande tamano="1.3em" color="#ffffff" peso="500">**Paso 2**</Grande> Entrena el stat respectivo de la Fruta del Diablo que usaste.
+
+      <Grande tamano="1.3em" color="#ffffff" peso="500">**Paso 3**</Grande> Alimenta con el Limón del Juicio.
+    </TextoImagen>
+:::tip[**TIP**]
+Cada limón del juicio reduce la vida máxima que puede tener un digimon, puedes usar 3 sin que te afecte o 2 si tu digimon hará side.
+:::
+  </TabItem>
+</Tabs>
+    Tras esto complementa con Tomates Milagrosos preferentemente para acelerar el progreso,
+    aprovechando las horas solar y lunar.
+    En caso de no contar con los ítems mencionados, puedes depender de Zanahorias y Mega Zanahorias, pero el proceso será muy largo,
+    llegando a tener que usar más de 1 día para llevarlo al 100%. 
+
+
+:::tip[**TIP**]
+Cada etapa requiere más para entrenarse al máximo, tenlo en cuenta al planear tus runs
+:::
